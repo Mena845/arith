@@ -20,7 +20,7 @@ public class ArithmeticController {
         return arithmeticService.add(a, b);
     }
 
-    @GetMapping("/subtract")
+    @GetMapping("/sub")
     public long subtract(
             @RequestParam long a,
             @RequestParam long b
